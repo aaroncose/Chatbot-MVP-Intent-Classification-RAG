@@ -1,0 +1,85 @@
+{
+  "categoria": "tarifas_precios",
+  "cuotas_gimnasio": [
+    {
+      "plan": "Tarifa Libre",
+      "precio": "49,90 €/mes",
+      "compromiso": "Sin permanencia",
+      "incluye": "Acceso ilimitado a todas las zonas, clases colectivas, sauna"
+    },
+    {
+      "plan": "Tarifa Anual",
+      "precio": "39,90 €/mes",
+      "compromiso": "12 meses",
+      "incluye": "Todo lo de Libre + 1 revisión corporal trimestral gratuita + matrícula gratis"
+    },
+    {
+      "plan": "Tarifa Estudiante",
+      "precio": "29,90 €/mes",
+      "compromiso": "Sin permanencia",
+      "incluye": "Acceso completo (requiere carnet de estudiante vigente, menores de 26 años)"
+    },
+    {
+      "plan": "Tarifa Pareja",
+      "precio": "69,90 €/mes (los 2)",
+      "compromiso": "12 meses",
+      "incluye": "Acceso completo para 2 personas convivientes"
+    },
+    {
+      "plan": "Tarifa Familiar",
+      "precio": "89,90 €/mes",
+      "compromiso": "12 meses",
+      "incluye": "Acceso para 2 adultos + hijos de 14 a 17 años"
+    },
+    {
+      "plan": "Bono 10 días",
+      "precio": "59,00 €",
+      "compromiso": "Sin permanencia",
+      "incluye": "10 entradas a usar en 60 días"
+    },
+    {
+      "plan": "Entrada día",
+      "precio": "9,90 €",
+      "compromiso": "Sin compromiso",
+      "incluye": "Acceso un solo día"
+    }
+  ],
+  "matricula": {
+    "precio": "29,90 €",
+    "aplica_a": "Todas las tarifas excepto Tarifa Anual (que tiene matrícula gratuita)"
+  },
+  "pago_anual_unico": {
+    "precio": "430 €",
+    "ahorro": "48,80 € al año respecto al pago mensual"
+  },
+  "entrenamiento_personal": [
+    {"servicio": "Sesión individual", "precio": "40 €", "duracion": "60 minutos"},
+    {"servicio": "Bono 5 sesiones", "precio": "175 € (35 €/sesión)", "duracion": "60 min cada una"},
+    {"servicio": "Bono 10 sesiones", "precio": "320 € (32 €/sesión)", "duracion": "60 min cada una"},
+    {"servicio": "Sesión dúo (2 personas)", "precio": "55 €", "duracion": "60 minutos"},
+    {"servicio": "Bono 10 sesiones dúo", "precio": "480 € (48 €/sesión para 2)", "duracion": "60 min cada una"},
+    {"servicio": "Planificación mensual online", "precio": "60 €/mes", "incluye": "Plan + revisión semanal por email"},
+    {"servicio": "Valoración inicial + plan", "precio": "25 €", "duracion": "45 minutos con test composición corporal"}
+  ],
+  "nutricion": [
+    {"servicio": "Primera consulta", "precio": "50 €", "incluye": "Valoración completa, historial, objetivos, plan alimentario"},
+    {"servicio": "Consulta seguimiento", "precio": "35 €", "incluye": "Revisión de progreso, ajuste de dieta"},
+    {"servicio": "Pack 4 consultas", "precio": "120 €", "incluye": "1 primera consulta + 3 seguimientos"},
+    {"servicio": "Plan nutricional online", "precio": "45 €", "incluye": "Plan por email + 2 revisiones"}
+  ],
+  "fisioterapia": [
+    {"servicio": "Sesión fisioterapia", "precio": "45 €", "duracion": "50 minutos"},
+    {"servicio": "Bono 5 sesiones", "precio": "200 € (40 €/sesión)", "duracion": "50 min cada una"},
+    {"servicio": "Punción seca", "precio": "50 €", "duracion": "40 minutos"},
+    {"servicio": "Vendaje neuromuscular", "precio": "15 € (complemento)", "duracion": "-"},
+    {"servicio": "Valoración postural", "precio": "30 €", "duracion": "30 minutos"}
+  ],
+  "otros_servicios": [
+    {"servicio": "Alquiler taquilla mensual", "precio": "10 €/mes"},
+    {"servicio": "Alquiler toalla", "precio": "2 €"},
+    {"servicio": "Test InBody", "precio": "15 € (gratis con Tarifa Anual cada 3 meses)"},
+    {"servicio": "Camiseta Atlas Fitness", "precio": "19,90 €"},
+    {"servicio": "Bidón Atlas Fitness", "precio": "8,90 €"},
+    {"servicio": "Parking 1h", "precio": "Gratis con validación"}
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "categoria": "bajas_cancelaciones",
+  "baja_socio": {
+    "sin_permanencia": {
+      "tarifas": ["Tarifa Libre", "Tarifa Estudiante", "Bono 10 días"],
+      "proceso": "Avisar con 15 días de antelación al próximo cobro",
+      "como": "Email a admin@atlasfitness.es o presencialmente en recepción"
+    },
+    "con_permanencia": {
+      "tarifas": ["Tarifa Anual", "Tarifa Pareja", "Tarifa Familiar"],
+      "compromiso": "12 meses",
+      "penalizacion": "2 mensualidades o importe restante del compromiso (lo que sea menor)"
+    },
+    "desistimiento_legal": {
+      "plazo": "14 días naturales desde la firma",
+      "devolucion": "Importe íntegro excepto días proporcionales disfrutados"
+    },
+    "baja_medica": {
+      "requisito": "Certificado médico oficial",
+      "opciones": ["Congelar cuota hasta 3 meses", "Baja sin penalización"]
+    }
+  },
+  "congelacion_cuota": {
+    "quien_puede": "Socios con Tarifa Anual, Pareja o Familiar",
+    "frecuencia": "1 vez al año",
+    "duracion_maxima": "30 días",
+    "antelacion": "7 días mínimo",
+    "coste": "No se cobra cuota durante el periodo congelado",
+    "mas_de_30_dias": "Solo con justificación médica"
+  },
+  "cancelacion_bonos": {
+    "entrenamiento_personal": {
+      "reembolso": "No reembolsables",
+      "transferible": "Sí, a otra persona",
+      "validez": "3 meses"
+    },
+    "fisioterapia": "Misma política que entrenamiento personal",
+    "clases_colectivas": {
+      "cancelacion_gratuita": "Hasta 2 horas antes",
+      "penalizacion": "3 no-shows en un mes = bloqueo 7 días"
+    },
+    "nutricion": {
+      "cancelacion_gratuita": "Hasta 24 horas antes",
+      "cancelacion_tardia": "Se cobra al 50%"
+    }
+  },
+  "garantias": {
+    "primera_sesion_pt": "Si no queda satisfecho, se repite gratis con mismo u otro entrenador",
+    "primeros_7_dias": "Si no está satisfecho con instalaciones, baja con devolución total",
+    "profesionales": "Nutrición y fisioterapia por profesionales colegiados y titulados"
+  },
+  "pulsera_acceso": {
+    "deposito": "10 €, reembolsable al devolver en buen estado",
+    "perdida_rotura": "Reposición 10 €",
+    "uso": "Personal e intransferible",
+    "compartir": "Motivo de baja inmediata sin reembolso"
+  }
+}

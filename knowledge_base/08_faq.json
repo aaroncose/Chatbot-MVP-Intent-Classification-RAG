@@ -1,0 +1,157 @@
+{
+  "categoria": "faq",
+  "preguntas": [
+    {
+      "pregunta": "¿Cuánto cuesta apuntarse al gimnasio?",
+      "respuesta": "Depende de la tarifa. La más popular es Tarifa Libre a 49,90 €/mes sin permanencia. Con compromiso de 12 meses, la Tarifa Anual baja a 39,90 €/mes sin matrícula. También hay tarifa estudiante a 29,90 €/mes."
+    },
+    {
+      "pregunta": "¿Hay matrícula?",
+      "respuesta": "Sí, 29,90 € para todas las tarifas excepto la Tarifa Anual que tiene matrícula gratuita."
+    },
+    {
+      "pregunta": "¿Puedo probar el gimnasio antes de apuntarme?",
+      "respuesta": "Sí. Entrada de día por 9,90 € o visita guiada gratuita sin compromiso en horario de recepción."
+    },
+    {
+      "pregunta": "¿Cuál es el horario del gimnasio?",
+      "respuesta": "Lunes a viernes 06:30-22:30, sábados 08:00-20:00, domingos y festivos 09:00-14:00. Fuera del horario de recepción el acceso es con pulsera."
+    },
+    {
+      "pregunta": "¿Hay parking?",
+      "respuesta": "No tenemos parking propio, pero hay acuerdo con Parking Colón (C/ Jorge Juan). Validamos 1 hora gratis en recepción."
+    },
+    {
+      "pregunta": "¿Puedo ir con un amigo que no es socio?",
+      "respuesta": "Tu amigo puede comprar entrada de día (9,90 €). Si vienen juntos, la Tarifa Pareja (69,90 €/mes los dos) es muy buena opción."
+    },
+    {
+      "pregunta": "¿Aceptáis menores de edad?",
+      "respuesta": "Sí, desde los 14 años con autorización de tutor legal. De 14-15 años deben venir con adulto socio. Desde 16 pueden venir solos."
+    },
+    {
+      "pregunta": "¿Las clases colectivas están incluidas?",
+      "respuesta": "Sí, todas las clases (spinning, yoga, zumba, HIIT, body pump, etc.) están incluidas sin coste adicional. Solo hay que reservar plaza en la app."
+    },
+    {
+      "pregunta": "¿Cómo reservo una clase?",
+      "respuesta": "App Atlas Fitness, web www.atlasfitness.es/clases o en recepción. Reservas abiertas con 48h de antelación."
+    },
+    {
+      "pregunta": "¿Qué pasa si reservo y no voy?",
+      "respuesta": "Si no cancelas con 2h de antelación, cuenta como no-show. Tres no-shows en un mes = bloqueo de reservas 7 días."
+    },
+    {
+      "pregunta": "¿Ofrecéis entrenamiento personal?",
+      "respuesta": "Sí, 5 entrenadores especializados. Sesión individual 40 €, con bonos baja hasta 32 €/sesión. Primera sesión: valoración inicial por 25 €."
+    },
+    {
+      "pregunta": "¿Puedo elegir entrenador?",
+      "respuesta": "Sí, según su especialidad y disponibilidad. Si no tienes preferencia, te asignamos uno según tus objetivos."
+    },
+    {
+      "pregunta": "¿Tenéis nutricionista?",
+      "respuesta": "Sí, Dra. Carmen Ripoll, martes y jueves 10:00-14:00 con cita previa. Primera consulta 50 €. También plan online por 45 €."
+    },
+    {
+      "pregunta": "¿Tenéis fisioterapia?",
+      "respuesta": "Sí, Víctor Alonso, lunes, miércoles y viernes 16:00-20:00. Sesión 45 € o 40 € con bono de 5."
+    },
+    {
+      "pregunta": "¿Cómo me doy de baja?",
+      "respuesta": "Email a admin@atlasfitness.es o en recepción. Sin permanencia: avisar 15 días antes del cobro. Tarifas anuales: revisar condiciones de permanencia."
+    },
+    {
+      "pregunta": "¿Puedo congelar mi cuota si me voy de vacaciones?",
+      "respuesta": "Sí, socios con tarifa anual pueden congelar 1 vez al año hasta 30 días. Solicitar con 7 días de antelación. No se cobra durante ese periodo."
+    },
+    {
+      "pregunta": "¿Qué formas de pago aceptáis?",
+      "respuesta": "Cuotas mensuales: domiciliación bancaria. Pagos puntuales: tarjeta, efectivo, Bizum, transferencia. Todos los precios incluyen IVA."
+    },
+    {
+      "pregunta": "¿Puedo pagar la tarifa anual de una vez?",
+      "respuesta": "Sí, pago único anual 430 €, ahorro de 48,80 € respecto al pago mensual."
+    },
+    {
+      "pregunta": "¿Cuándo se cobra la cuota?",
+      "respuesta": "Entre el 1 y el 5 de cada mes por domiciliación bancaria."
+    },
+    {
+      "pregunta": "¿Hay duchas y taquillas?",
+      "respuesta": "Sí, vestuarios con duchas calientes, taquillas (trae candado o alquila fija por 10 €/mes), secadores. Limpieza varias veces al día."
+    },
+    {
+      "pregunta": "¿Hay sauna?",
+      "respuesta": "Sí, sauna finlandesa mixta incluida en todas las tarifas. No requiere reserva. Aforo máximo 8 personas."
+    },
+    {
+      "pregunta": "¿Es accesible para personas con movilidad reducida?",
+      "respuesta": "Sí, planta baja sin barreras arquitectónicas. Vestuario adaptado. Entrenadora Lucía especializada en adaptación de ejercicios."
+    },
+    {
+      "pregunta": "¿Descuentos para empresas?",
+      "respuesta": "Sí, convenios desde 5 empleados con 15% descuento. Contactar con laura@atlasfitness.es."
+    },
+    {
+      "pregunta": "¿Puedo regalar una suscripción?",
+      "respuesta": "Sí, tarjetas regalo en recepción: entrada de día, bono 10 días, meses de cuota o bonos PT."
+    },
+    {
+      "pregunta": "¿Qué necesito traer para entrenar?",
+      "respuesta": "Ropa deportiva, zapatillas limpias de interior, toalla (obligatoria), candado para taquilla. Hay fuentes de agua pero mejor trae bidón."
+    },
+    {
+      "pregunta": "¿Tienen WiFi?",
+      "respuesta": "Sí, WiFi gratuito. Red: ATLAS_GUEST. Contraseña en recepción."
+    },
+    {
+      "pregunta": "¿Puedo entrenar los domingos?",
+      "respuesta": "Sí, domingos y festivos 09:00-14:00. Acceso con pulsera, no hay personal ni clases colectivas."
+    },
+    {
+      "pregunta": "¿Qué hago si pierdo la pulsera?",
+      "respuesta": "Avisa en recepción, WhatsApp o email. Se desactiva por seguridad y se emite nueva por 10 €."
+    },
+    {
+      "pregunta": "¿Puedo llevar mi comida o batido?",
+      "respuesta": "Puedes traer bidón con batido o barrita, pero no hay comedor. No se puede comer en zonas de entrenamiento. Hay máquinas expendedoras en recepción."
+    },
+    {
+      "pregunta": "¿Qué pasa si me lesiono?",
+      "respuesta": "Hay seguro de responsabilidad civil y desfibrilador. Entrenadores con formación en primeros auxilios. Si es grave, llamamos a emergencias."
+    },
+    {
+      "pregunta": "¿Puedo entrenar embarazada?",
+      "respuesta": "Sí, con autorización médica. Lucía Fernández especializada en ejercicio adaptado e hipopresivos para embarazo y postparto."
+    },
+    {
+      "pregunta": "¿Tienen entrenamiento online?",
+      "respuesta": "Planificación mensual online (60 €/mes): plan personalizado con revisión semanal por email. No hay clases en streaming actualmente."
+    },
+    {
+      "pregunta": "¿Se puede usar la sauna sin entrenar?",
+      "respuesta": "Sí, como socio puedes usar la sauna cualquier día, solo pasa tu pulsera de acceso."
+    },
+    {
+      "pregunta": "¿Cuánto dura el compromiso de Tarifa Anual?",
+      "respuesta": "12 meses. Si te vas antes, penalización de 2 mensualidades o importe restante (lo menor)."
+    },
+    {
+      "pregunta": "¿Puedo cambiar de tarifa?",
+      "respuesta": "Subir de tarifa: en cualquier momento. Bajar: completar permanencia si la tienes y avisar 15 días antes."
+    },
+    {
+      "pregunta": "¿Hay lista de espera si la clase está llena?",
+      "respuesta": "Sí, la app permite apuntarte. Si alguien cancela, te notifica y tienes 15 minutos para confirmar."
+    },
+    {
+      "pregunta": "¿Edad máxima para apuntarse?",
+      "respuesta": "No hay máxima. Lucía Fernández trabaja con personas de 60, 70+ años con programas de movilidad, equilibrio y fuerza adaptada."
+    },
+    {
+      "pregunta": "¿Tienen aire acondicionado?",
+      "respuesta": "Sí, todo climatizado entre 20-22°C. Sala de cycling con ventilación reforzada."
+    }
+  ]
+}

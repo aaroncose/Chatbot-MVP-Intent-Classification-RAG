@@ -1,0 +1,53 @@
+{
+  "categoria": "alta_reservas",
+  "alta_socio": {
+    "pasos": [
+      "1. Visita el centro o la web (www.atlasfitness.es/alta)",
+      "2. Elige tu tarifa con ayuda del personal",
+      "3. Presenta documentación: DNI/NIE en vigor",
+      "4. Firma del contrato y domiciliación bancaria",
+      "5. Recibe tu pulsera de acceso (depósito 10 €, reembolsable al devolver)",
+      "6. Descarga la app Atlas Fitness"
+    ],
+    "documentacion_menores": "Autorización firmada por tutor legal + fotocopia DNI del tutor",
+    "documentacion_estudiantes": "Carnet de estudiante vigente",
+    "tiempo_proceso": "10-15 minutos",
+    "menores_edad": {
+      "edad_minima": 14,
+      "14_15_años": "Deben venir acompañados de un adulto socio",
+      "16_años_o_mas": "Pueden venir solos con autorización"
+    }
+  },
+  "reservar_clase": {
+    "pasos": [
+      "1. Abre la app Atlas Fitness o web www.atlasfitness.es/clases",
+      "2. Selecciona clase, día y hora",
+      "3. Confirma la reserva (recibirás confirmación por email/notificación)",
+      "4. Cancela con al menos 2 horas de antelación si no puedes asistir"
+    ],
+    "antelacion": "Hasta 48 horas antes",
+    "lista_espera": "Si la clase está llena, puedes apuntarte. Si alguien cancela, te notifica y tienes 15 minutos para confirmar"
+  },
+  "reservar_entrenador_personal": {
+    "pasos": [
+      "1. Contacta por WhatsApp (+34 660 112 233), teléfono, email o recepción",
+      "2. Indica objetivos y preferencia de entrenador (opcional)",
+      "3. Primera sesión: valoración inicial (25 €)",
+      "4. Se acuerda horario y se paga bono o sesión suelta"
+    ]
+  },
+  "reservar_nutricion": {
+    "pasos": [
+      "1. Contacta por teléfono, WhatsApp o recepción",
+      "2. Disponibilidad: martes y jueves 10:00-14:00",
+      "3. Se confirma cita y se envía cuestionario previo por email"
+    ]
+  },
+  "reservar_fisioterapia": {
+    "pasos": [
+      "1. Contacta por teléfono, WhatsApp, recepción o email",
+      "2. Disponibilidad: lunes, miércoles y viernes 16:00-20:00",
+      "3. Se recomienda traer informes médicos si los hay"
+    ]
+  }
+}

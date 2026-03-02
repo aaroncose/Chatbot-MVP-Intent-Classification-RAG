@@ -1,0 +1,52 @@
+{
+  "categoria": "datos_generales",
+  "nombre_comercial": "Atlas Fitness Club",
+  "razon_social": "Atlas Fitness Valencia S.L.",
+  "cif": "B98765432",
+  "direccion": "Calle Colón 48, planta baja, 46004 Valencia, España",
+  "contacto": {
+    "telefono": "960 123 456",
+    "whatsapp": "+34 660 112 233",
+    "email_general": "info@atlasfitness.es",
+    "email_admin": "admin@atlasfitness.es",
+    "web": "www.atlasfitness.es",
+    "instagram": "@atlasfitness_vlc",
+    "tiktok": "@atlasfitness_vlc"
+  },
+  "horarios": {
+    "lunes_viernes": "06:30 - 22:30",
+    "sabados": "08:00 - 20:00",
+    "domingos_festivos": "09:00 - 14:00",
+    "nochebuena_nochevieja": "08:00 - 14:00",
+    "navidad_anyo_nuevo": "Cerrado",
+    "recepcion_personal": {
+      "lunes_viernes": "09:00 - 21:00",
+      "sabados": "09:00 - 14:00"
+    }
+  },
+  "como_llegar": {
+    "metro": "Estación Colón (líneas 3 y 5), a 1 minuto andando",
+    "autobus": "Líneas 4, 6, 8, 9, 10, 11, 16, 26, 27, 28, 31, 32, 70, 71, 81 (parada Colón)",
+    "coche": "Parking público Colón (entrada por C/ Jorge Juan). Clientes Atlas tienen 1 hora gratis con validación en recepción",
+    "bici_patinete": "Aparcamiento de bicicletas en la puerta. Estación Valenbisi a 50 metros"
+  },
+  "instalaciones": {
+    "superficie": "1.200 m² en planta baja sin barreras arquitectónicas",
+    "zona_musculacion": "Más de 80 máquinas Technogym y Hammer Strength",
+    "zona_peso_libre": "Racks, plataformas de peso muerto, barras olímpicas, discos calibrados",
+    "zona_cardio": "30 máquinas (cintas, elípticas, bicicletas, remo)",
+    "salas_clases": "2 salas (60 m² y 45 m²)",
+    "sala_cycling": "25 bicicletas Keiser M3i",
+    "zona_funcional": "Turf, trineos, cuerdas, kettlebells, TRX",
+    "vestuarios": "Masculino y femenino con duchas, taquillas, secadores",
+    "sauna": "Finlandesa mixta, incluida en todas las tarifas",
+    "otros": ["WiFi gratuito", "Desfibrilador DEA", "Máquinas expendedoras"]
+  },
+  "datos_empresa": {
+    "fundacion": 2021,
+    "socios_activos": "Más de 1.400",
+    "marcas_maquinas": ["Technogym", "Hammer Strength", "Keiser"],
+    "seguro": "Responsabilidad civil con AXA",
+    "temperatura": "20-22°C todo el año"
+  }
+}

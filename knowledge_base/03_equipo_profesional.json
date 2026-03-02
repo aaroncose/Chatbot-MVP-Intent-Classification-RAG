@@ -1,0 +1,83 @@
+{
+  "categoria": "equipo_profesional",
+  "direccion": [
+    {
+      "nombre": "Carlos Martín Navarro",
+      "cargo": "Director general y fundador",
+      "email": "carlos@atlasfitness.es"
+    },
+    {
+      "nombre": "Laura Gómez Ferrer",
+      "cargo": "Directora de operaciones",
+      "email": "laura@atlasfitness.es"
+    }
+  ],
+  "entrenadores_personales": [
+    {
+      "nombre": "Alejandro Ruiz López",
+      "especialidad": "Hipertrofia, fuerza, powerlifting",
+      "disponibilidad": "Lunes a viernes 07:00-15:00",
+      "certificaciones": "NSCA-CPT, especialista en periodización"
+    },
+    {
+      "nombre": "Marina Torres Vidal",
+      "especialidad": "Pérdida de grasa, tonificación, entrenamiento femenino",
+      "disponibilidad": "Lunes a viernes 10:00-18:00",
+      "certificaciones": "ACSM-EP, nutrición deportiva"
+    },
+    {
+      "nombre": "Pablo Sánchez Gil",
+      "especialidad": "Entrenamiento funcional, CrossTraining, HIIT",
+      "disponibilidad": "Lunes a viernes 15:00-22:00, sábados 09:00-14:00",
+      "certificaciones": "CrossFit L2, Kettlebell Instructor"
+    },
+    {
+      "nombre": "Lucía Fernández Royo",
+      "especialidad": "Rehabilitación, tercera edad, movilidad, hipopresivos",
+      "disponibilidad": "Lunes, miércoles y viernes 09:00-14:00",
+      "certificaciones": "Fisioterapeuta colegiada, Pilates terapéutico"
+    },
+    {
+      "nombre": "Daniel Herrero Blasco",
+      "especialidad": "Preparación física deportiva, rendimiento, velocidad",
+      "disponibilidad": "Martes y jueves 16:00-21:00, sábados 10:00-14:00",
+      "certificaciones": "CSCS (NSCA), máster en alto rendimiento"
+    }
+  ],
+  "monitores_clases": [
+    {
+      "nombre": "Andrea López Martín",
+      "clases": ["Zumba", "Body Combat", "GAP"],
+      "disponibilidad": "Lunes a viernes tardes"
+    },
+    {
+      "nombre": "Sergio Campos Díaz",
+      "clases": ["Spinning", "HIIT", "Funcional"],
+      "disponibilidad": "Lunes a viernes mañanas y tardes"
+    },
+    {
+      "nombre": "Natalia Reig Soler",
+      "clases": ["Yoga", "Pilates", "Stretching"],
+      "disponibilidad": "Lunes a sábado mañanas"
+    },
+    {
+      "nombre": "Iván Costa Pérez",
+      "clases": ["Body Pump", "CrossTraining", "Circuito"],
+      "disponibilidad": "Lunes a viernes tardes"
+    }
+  ],
+  "nutricionista": {
+    "nombre": "Dra. Carmen Ripoll Esteve",
+    "especialidad": "Nutrición deportiva, pérdida de peso, dietas clínicas",
+    "disponibilidad": "Martes y jueves 10:00-14:00 (cita previa)"
+  },
+  "fisioterapeuta": {
+    "nombre": "Víctor Alonso Navarro",
+    "especialidad": "Fisioterapia deportiva, lesiones musculares, recuperación",
+    "disponibilidad": "Lunes, miércoles y viernes 16:00-20:00 (cita previa)"
+  },
+  "recepcion": [
+    {"nombre": "Marta Ibáñez García", "turno": "Mañanas (09:00-15:00)"},
+    {"nombre": "Raúl Gimeno Soriano", "turno": "Tardes (15:00-21:00)"}
+  ]
+}

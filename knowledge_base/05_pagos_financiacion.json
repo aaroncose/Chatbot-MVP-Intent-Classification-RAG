@@ -1,0 +1,38 @@
+{
+  "categoria": "pagos_financiacion",
+  "metodos_pago": {
+    "domiciliacion_bancaria": {
+      "descripcion": "Método principal para cuotas mensuales",
+      "cobro": "Entre el 1 y el 5 de cada mes"
+    },
+    "tarjeta": {
+      "tipos": ["Visa", "Mastercard", "Contactless"],
+      "uso": "Disponible para todos los pagos"
+    },
+    "efectivo": {
+      "uso": "Solo pagos puntuales (entradas, bonos, productos)",
+      "restriccion": "No se acepta para cuotas mensuales"
+    },
+    "bizum": {
+      "uso": "Pagos puntuales hasta 150 €"
+    },
+    "transferencia": {
+      "iban": "ES12 0182 5678 90 1234567890",
+      "banco": "CaixaBank",
+      "indicar": "Nombre completo y concepto"
+    }
+  },
+  "financiacion": {
+    "bonos_pt_10_sesiones": "Pago en 2 plazos sin intereses (50% al contratar, 50% a los 30 días)",
+    "tarifa_anual": {
+      "opcion_mensual": "39,90 €/mes por domiciliación",
+      "opcion_anual": "430 € (ahorro de 48,80 €)"
+    },
+    "financiacion_externa": "No ofrecemos financiación externa ni colaboración con financieras"
+  },
+  "facturacion": {
+    "factura_mensual": "Automática por email a todos los socios",
+    "facturas_adicionales": "Bajo solicitud en recepción o email admin@atlasfitness.es",
+    "iva": "Incluido en todos los precios (21%)"
+  }
+}

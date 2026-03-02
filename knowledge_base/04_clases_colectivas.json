@@ -1,0 +1,104 @@
+{
+  "categoria": "clases_colectivas",
+  "nota": "Todas las clases están incluidas en cualquier tarifa de socio sin coste adicional",
+  "clases": [
+    {
+      "nombre": "Spinning",
+      "descripcion": "Ciclismo indoor con música, intervalos de intensidad",
+      "duracion": "45 min",
+      "aforo": 25,
+      "monitor": "Sergio Campos Díaz"
+    },
+    {
+      "nombre": "Body Pump",
+      "descripcion": "Tonificación con barra y discos al ritmo de la música",
+      "duracion": "55 min",
+      "aforo": 30,
+      "monitor": "Iván Costa Pérez"
+    },
+    {
+      "nombre": "Zumba",
+      "descripcion": "Baile fitness con ritmos latinos",
+      "duracion": "50 min",
+      "aforo": 35,
+      "monitor": "Andrea López Martín"
+    },
+    {
+      "nombre": "HIIT",
+      "descripcion": "Alta intensidad por intervalos, quema de grasa máxima",
+      "duracion": "30 min",
+      "aforo": 20,
+      "monitor": "Sergio Campos Díaz"
+    },
+    {
+      "nombre": "Yoga Vinyasa",
+      "descripcion": "Yoga dinámico, flexibilidad y control corporal",
+      "duracion": "60 min",
+      "aforo": 20,
+      "monitor": "Natalia Reig Soler"
+    },
+    {
+      "nombre": "Pilates Mat",
+      "descripcion": "Pilates en suelo, core y postura",
+      "duracion": "55 min",
+      "aforo": 20,
+      "monitor": "Natalia Reig Soler"
+    },
+    {
+      "nombre": "Body Combat",
+      "descripcion": "Artes marciales coreografiadas con música",
+      "duracion": "55 min",
+      "aforo": 30,
+      "monitor": "Andrea López Martín"
+    },
+    {
+      "nombre": "GAP",
+      "descripcion": "Glúteos, abdominales y piernas",
+      "duracion": "45 min",
+      "aforo": 25,
+      "monitor": "Andrea López Martín"
+    },
+    {
+      "nombre": "Funcional",
+      "descripcion": "Entrenamiento con peso corporal, kettlebells, cuerdas",
+      "duracion": "45 min",
+      "aforo": 15,
+      "monitor": "Sergio Campos Díaz"
+    },
+    {
+      "nombre": "CrossTraining",
+      "descripcion": "WOD variados con ejercicios de fuerza y cardio",
+      "duracion": "50 min",
+      "aforo": 15,
+      "monitor": "Iván Costa Pérez"
+    },
+    {
+      "nombre": "Stretching",
+      "descripcion": "Estiramientos guiados, recuperación y movilidad",
+      "duracion": "30 min",
+      "aforo": 25,
+      "monitor": "Natalia Reig Soler"
+    },
+    {
+      "nombre": "Circuito",
+      "descripcion": "Estaciones rotativas con ejercicios variados",
+      "duracion": "40 min",
+      "aforo": 16,
+      "monitor": "Iván Costa Pérez"
+    },
+    {
+      "nombre": "Hipopresivos",
+      "descripcion": "Técnica de vacío abdominal, suelo pélvico",
+      "duracion": "30 min",
+      "aforo": 15,
+      "monitor": "Lucía Fernández Royo"
+    }
+  ],
+  "reservas": {
+    "como_reservar": "App Atlas Fitness o web www.atlasfitness.es/clases o en recepción",
+    "antelacion_maxima": "48 horas",
+    "cancelacion": "Al menos 2 horas de antelación",
+    "penalizacion_no_show": "Tres no-shows en un mes = bloqueo de reservas 7 días"
+  },
+  "horario_semanal": "Disponible en la app y web, se actualiza cada lunes"
+}

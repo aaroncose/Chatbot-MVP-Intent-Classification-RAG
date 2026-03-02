@@ -1,94 +1,85 @@
-# Chatbot MVP - Clasificador de Intenciones
+# Chatbot MVP - Clasificador de Intenciones + RAG
 
-Un chatbot sencillo que entiende qué quiere decir el usuario. Usamos BERT en español para clasificar mensajes en categorías.
+Chatbot para un gimnasio que entiende qué quiere el usuario y responde con información real. Usa BERT en español para clasificar intenciones y RAG para buscar en la base de conocimiento.
 
-## Explicación
+## Cómo funciona
 
-La idea es simple: alguien escribe "quiero darme de alta en el gym" y el bot entiende que quiere **inscribirse**. Alguien pregunta "cuánto cuesta la cuota mensual" y detecta que es una **consulta de precio**.
+```
+Usuario escribe → BERT detecta intención → RAG busca info relevante → Respuesta
+```
 
-Esto es la base de cualquier chatbot decente. Primero entender la intención, después responder.
+Ejemplo:
+
+- Usuario: "cuánto cuesta apuntarse"
+- BERT: intención = `consulta_precio`
+- RAG: encuentra tarifas en la base de conocimiento
+- Respuesta: "La Tarifa Libre cuesta 49,90€/mes sin permanencia..."
 
 ## Stack técnico
 
-- **Modelo base**: `bert-base-spanish-wwm-cased` (BERT entrenado específicamente en español)
+- **Clasificador**: `bert-base-spanish-wwm-cased`
+- **Embeddings**: `paraphrase-multilingual-MiniLM-L12-v2` (sentence-transformers)
+- **Búsqueda**: FAISS
 - **Framework**: Hugging Face Transformers
-- **Tipo de tarea**: Clasificación de secuencias (sequence classification)
 
 ## Intenciones que detecta
 
-El bot clasifica mensajes en 10 categorías pensadas para un gimnasio/centro fitness:
+10 categorías para un gimnasio:
 
 | Intención | Ejemplos |
 |-----------|----------|
 | `inscribirse` | "quiero hacerme socio", "cómo me inscribo" |
-| `consulta_precio` | "cuánto cuesta al mes", "precio matrícula" |
+| `consulta_precio` | "cuánto cuesta al mes la clase de zumba", "precio matrícula" |
 | `clases_grupales` | "horario de spinning", "tenéis yoga" |
-| `entrenador_personal` | "quiero un personal trainer", "precio entrenador", "plan personalizado" |
+| `entrenador_personal` | "quiero un plan personalizado", "precio entrenador" |
 | `consulta_horario` | "a qué hora abrís", "abiertos domingos" |
-| `consulta_financiacion` | "se puede pagar a plazos", "financiación" |
-| `cancelar_baja` | "quiero darme de baja", "cancelar suscripción" |
-| `problema_acceso` | "no funciona mi pulsera", "problema con la app" |
+| `consulta_financiacion` | "se pueden pagar a plazos los planes personalizados" |
+| `cancelar_baja` | "quiero darme de baja" |
+| `problema_acceso` | "no funciona mi pulsera" |
 | `info_general` | "tenéis parking", "dónde estáis" |
-| `cambiar_plan` | "quiero pasar a premium", "upgrade membresía" |
+| `cambiar_plan` | "quiero pasar a premium", "quiero apuntarme a clases" |
 
-## Cómo funciona
+## Base de conocimiento
 
-1. **Tokenización**: El texto se convierte en números que el modelo entiende
-2. **BERT procesa**: El modelo analiza el contexto de cada palabra
-3. **Clasificación**: Una capa final decide la intención más probable
-
-```python
-# Ejemplo básico
-texto = "quiero apuntarme al gym"
-→ tokenizar → BERT → softmax → "inscribirse" (87% confianza)
-```
-
-## Dataset
-
-80 ejemplos escritos a mano, 8 por cada intención. Es poco, pero suficiente para un MVP. En producción habría que meter más datos y más variados.
-
-Split:
-
-- Train: 64 ejemplos (80%)
-- Test: 16 ejemplos (20%)
-
-## Hiperparámetros del entrenamiento
+Información estructurada en JSON para que el RAG pueda buscar:
 
 ```
-Épocas: 10
-Batch size: 8
-Learning rate: 2e-5
-Scheduler: cosine
-Weight decay: 0.01
+knowledge_base/
+├── 01_datos_generales.json    → Contacto, horarios, ubicación
+├── 02_tarifas_precios.json    → Cuotas, PT, nutrición, fisio
+├── 03_equipo_profesional.json → Entrenadores, monitores
+├── 04_clases_colectivas.json  → 13 clases con horarios
+├── 05_pagos_financiacion.json → Métodos de pago
+├── 06_alta_reservas.json      → Proceso de alta
+├── 07_bajas_cancelaciones.json → Política de bajas
+└── 08_faq.json                → 40 preguntas frecuentes
 ```
 
 ## Estructura del proyecto
 
 ```
-├── P010226_Chatbot_MVP_Intent_Classification_+_RAG.ipynb   # Todo el código
+├── P010226_Chatbot_MVP_Intent_Classification_+_RAG.ipynb
+├── knowledge_base/
+│   └── (8 archivos JSON)
+├── gimnasio atlas fitness.pdf  → Documento original
 └── README.md
 ```
 
 ## Para probarlo
 
-Abre el notebook en Google Colab o Jupyter. Todo está pensado para ejecutarse celda a celda.
+Abre el notebook en Google Colab o Jupyter. Ejecuta celda a celda.
 
 Necesitas:
 
 - Python 3.8+
-- GPU recomendada (aunque funciona en CPU, va más lento)
+- GPU recomendada (aunque funciona en CPU)
 
-## Próximos pasos
+## Pipeline del notebook
 
-- [ ] Ampliar el dataset con más ejemplos reales
-- [ ] Añadir la parte de RAG para respuestas contextuales
-- [ ] Probar con otros modelos (RoBERTa, DistilBERT)
-- [ ] Crear una API para integrarlo en un frontend
-
-## Notas
-
-Este es un MVP, no está pensado para producción directa. El objetivo es demostrar el concepto de clasificación de intenciones como primer paso de un chatbot.
+1. **Celdas 1-6**: Clasificador de intenciones (BERT)
+2. **Celdas 7-12**: Sistema RAG (embeddings + FAISS)
+3. **Próximo**: Modelo para generar respuestas
 
 ---
 
-Seguiré actualizando el README con más información.
+Proyecto en desarrollo.

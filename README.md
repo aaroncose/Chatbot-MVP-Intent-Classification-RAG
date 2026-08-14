@@ -1,6 +1,6 @@
 # Chatbot MVP - Clasificador de Intenciones + RAG
 
-Chatbot para un gimnasio que entiende qué quiere el usuario y responde con información real. Usa BERT en español para clasificar intenciones, RAG para buscar en la base de conocimiento y Mistral para generar respuestas.
+Chatbot que entiende qué quiere el usuario y responde con información real. Usa BERT en español para clasificar intenciones, RAG para buscar en la base de conocimiento y Mistral para generar respuestas.
 
 ## Cómo funciona
 
